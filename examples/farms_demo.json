@@ -1,0 +1,48 @@
+{"farms": [
+ {"farm_id": "NIIGATA-001", "farmer_name": "Sato Farm", "prefecture": "Niigata", "area_ha": 2.5,
+  "enrollment_date": "2026-11-30", "legal_compliance_confirmed": true,
+  "straw_incorporation_pct": 95, "compost_t_per_10a": 0,
+  "baseline_records": [
+    {"year": 2025, "start_date": "2025-07-01", "end_date": "2025-07-10"},
+    {"year": 2026, "start_date": "2026-07-02", "end_date": "2026-07-11"}],
+  "planned_drainage": {"start_date": "2027-06-25", "end_date": "2027-07-12", "heading_date": "2027-08-05"}},
+
+ {"farm_id": "AKITA-002", "farmer_name": "Suzuki Coop member", "prefecture": "Akita", "area_ha": 1.2,
+  "enrollment_date": "2026-11-30", "legal_compliance_confirmed": false,
+  "baseline_records": [{"year": 2026, "days": 10, "evidence_available": true}],
+  "planned_drainage": {"start_date": "2027-06-28", "end_date": "2027-07-12", "heading_date": "2027-08-01"}},
+
+ {"farm_id": "PUNJAB-003", "farmer_name": "Outside Japan", "country": "India", "prefecture": "Punjab",
+  "area_ha": 3.0, "enrollment_date": "2026-11-30", "legal_compliance_confirmed": true,
+  "other_carbon_schemes": ["Verra VM0042"],
+  "baseline_records": [{"year": 2025, "days": 7}, {"year": 2026, "days": 7}],
+  "planned_drainage": {"start_date": "2027-08-10", "end_date": "2027-08-25", "heading_date": "2027-08-05"}},
+
+ {"farm_id": "KUMAMOTO-004", "farmer_name": "Tanaka", "prefecture": "Kumamoto", "area_ha": 0.8,
+  "enrollment_date": "2026-11-30", "legal_compliance_confirmed": true,
+  "uses_water_management_system": true, "wms_records_equivalent_confirmed": true,
+  "compost_t_per_10a": 0.5, "measured_water_requirement_mm_per_day": 8.0,
+  "measurement_rain_free_evidence": true,
+  "baseline_records": [
+    {"year": 2025, "cycle": 1, "days": 8}, {"year": 2025, "cycle": 2, "days": 6},
+    {"year": 2026, "cycle": 1, "days": 9}, {"year": 2026, "cycle": 2, "days": 5}],
+  "planned_drainage": {"start_date": "2027-06-20", "end_date": "2027-07-05", "heading_date": "2027-07-30"}},
+
+  {"farm_id": "HOKKAIDO-005", "farmer_name": "Yamada", "prefecture": "Hokkaido", "area_ha": 4.5,
+  "enrollment_date": "2026-11-30", "legal_compliance_confirmed": true,
+  "straw_incorporation_pct": 90, "compost_t_per_10a": 0,
+  "baseline_records": [
+    {"year": 2025, "start_date": "2025-06-25", "end_date": "2025-07-03"},
+    {"year": 2026, "start_date": "2026-06-26", "end_date": "2026-07-04"}],
+  "planned_drainage": {"start_date": "2027-06-20", "end_date": "2027-07-06", "heading_date": "2027-07-28"}},
+
+ {"farm_id": "SHIZUOKA-006", "farmer_name": "Ito", "prefecture": "Shizuoka", "area_ha": 1.5,
+  "enrollment_date": "2026-11-30", "legal_compliance_confirmed": true,
+  "uses_water_management_system": false, "compost_t_per_10a": 1.0,
+  "baseline_records": [
+    {"year": 2025, "days": 7}, {"year": 2026, "days": 8}],
+  "planned_drainage": {"start_date": "2027-06-22", "end_date": "2027-07-05", "heading_date": "2027-07-25"}}
+
+]}
+
+

@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "status": "PLACEHOLDER_NOT_FROM_NIR",
+    "source": "REPLACE with Table 5-45 'CH4 Emission Factors from Rice Cultivation by Category (kg-CH4-C/ha/year)', latest National GHG Inventory Report of Japan (intermittent irrigation, WITHOUT prolonged mid-season drainage = baseline m0). Set status to VERIFIED_<NIR edition> once replaced.",
+    "units": "kg-CH4-C/ha/year",
+    "water_management": "intermittent_irrigation",
+    "gwp_ch4": 28,
+    "gwp_source": "PLACEHOLDER - use the latest GWP default applied at verification (AR5 = 28 assumed)"
+  },
+  "factors": {
+    "Hokkaido": {
+      "poorly_drained": {
+        "no_application": 150.0,
+        "compost": 225.0,
+        "rice_straw": 330.0
+      },
+      "daily_drainage": {
+        "no_application": 120.0,
+        "compost": 180.0,
+        "rice_straw": 264.0
+      },
+      "drainage_4h": {
+        "no_application": 97.5,
+        "compost": 146.2,
+        "rice_straw": 214.5
+      }
+    },
+    "Tohoku": {
+      "poorly_drained": {
+        "no_application": 190.0,
+        "compost": 285.0,
+        "rice_straw": 418.0
+      },
+      "daily_drainage": {
+        "no_application": 152.0,
+        "compost": 228.0,
+        "rice_straw": 334.4
+      },
+      "drainage_4h": {
+        "no_application": 123.5,
+        "compost": 185.2,
+        "rice_straw": 271.7
+      }
+    },
+    "Hokuriku": {
+      "poorly_drained": {
+        "no_application": 200.0,
+        "compost": 300.0,
+        "rice_straw": 440.0
+      },
+      "daily_drainage": {
+        "no_application": 160.0,
+        "compost": 240.0,
+        "rice_straw": 352.0
+      },
+      "drainage_4h": {
+        "no_application": 130.0,
+        "compost": 195.0,
+        "rice_straw": 286.0
+      }
+    },
+    "Kanto": {
+      "poorly_drained": {
+        "no_application": 210.0,
+        "compost": 315.0,
+        "rice_straw": 462.0
+      },
+      "daily_drainage": {
+        "no_application": 168.0,
+        "compost": 252.0,
+        "rice_straw": 369.6
+      },
+      "drainage_4h": {
+        "no_application": 136.5,
+        "compost": 204.8,
+        "rice_straw": 300.3
+      }
+    },
+    "Tokai/Kinki": {
+      "poorly_drained": {
+        "no_application": 220.0,
+        "compost": 330.0,
+        "rice_straw": 484.0
+      },
+      "daily_drainage": {
+        "no_application": 176.0,
+        "compost": 264.0,
+        "rice_straw": 387.2
+      },
+      "drainage_4h": {
+        "no_application": 143.0,
+        "compost": 214.5,
+        "rice_straw": 314.6
+      }
+    },
+    "Chugoku/Shikoku": {
+      "poorly_drained": {
+        "no_application": 230.0,
+        "compost": 345.0,
+        "rice_straw": 506.0
+      },
+      "daily_drainage": {
+        "no_application": 184.0,
+        "compost": 276.0,
+        "rice_straw": 404.8
+      },
+      "drainage_4h": {
+        "no_application": 149.5,
+        "compost": 224.2,
+        "rice_straw": 328.9
+      }
+    },
+    "Kyushu/Okinawa": {
+      "poorly_drained": {
+        "no_application": 240.0,
+        "compost": 360.0,
+        "rice_straw": 528.0
+      },
+      "daily_drainage": {
+        "no_application": 192.0,
+        "compost": 288.0,
+        "rice_straw": 422.4
+      },
+      "drainage_4h": {
+        "no_application": 156.0,
+        "compost": 234.0,
+        "rice_straw": 343.2
+      }
+    }
+  }
+}
